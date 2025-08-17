@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.94" height="18.842" viewBox="0 0 14.94 18.842">
+  <g id="_002-shopping-bag" data-name="002-shopping-bag" transform="translate(-53.023)">
+    <g id="Group_4006" data-name="Group 4006" transform="translate(53.023 3.717)">
+      <g id="Group_4005" data-name="Group 4005" transform="translate(0)">
+        <path id="Path_1481" data-name="Path 1481" d="M67.954,112.826l-.841-10.6A1.325,1.325,0,0,0,65.8,101H64.135v2.463a.552.552,0,0,1-1.1,0V101H57.955v2.463a.552.552,0,0,1-1.1,0V101H55.189a1.325,1.325,0,0,0-1.315,1.217l-.842,10.606a3.068,3.068,0,0,0,3.059,3.3h8.8a3.068,3.068,0,0,0,3.059-3.3Zm-4.975-5.4-2.854,2.854a.552.552,0,0,1-.781,0l-1.338-1.338a.552.552,0,1,1,.78-.78l.948.947,2.464-2.464a.552.552,0,1,1,.78.781Z" transform="translate(-53.023 -101.005)" fill="#005d6c"/>
+      </g>
+    </g>
+    <g id="Group_4008" data-name="Group 4008" transform="translate(56.851)">
+      <g id="Group_4007" data-name="Group 4007">
+        <path id="Path_1482" data-name="Path 1482" d="M160.681,0a3.646,3.646,0,0,0-3.642,3.642v.075h1.1V3.642a2.538,2.538,0,1,1,5.077,0v.075h1.1V3.642A3.646,3.646,0,0,0,160.681,0Z" transform="translate(-157.039)" fill="#005d6c"/>
+      </g>
+    </g>
+  </g>
+</svg>
